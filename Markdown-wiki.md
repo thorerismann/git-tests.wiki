@@ -1,4 +1,4 @@
-# This page is dedicated to markdown.
+# This page is the home of markdown testing
 
 ## Hashtags for headers - what is the smallest header possible?
 
