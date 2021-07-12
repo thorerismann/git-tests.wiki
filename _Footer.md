@@ -1,1 +1,1 @@
-Using the footer feature
+Hi I'm a footer :)
