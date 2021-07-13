@@ -1,1 +1,1 @@
-Hi I'm a footer :)
+This is the official footer of the git-test repository wiki.
