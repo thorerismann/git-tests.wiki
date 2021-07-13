@@ -1,3 +1,3 @@
-## The home of information related to github wikis!
+## The home of github wikis!
 
 Github wiki documentation here: https://guides.github.com/features/wikis/
